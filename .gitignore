@@ -1,0 +1,22 @@
+# Environment and secret files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Installed dependencies and generated output
+**/node_modules/
+**/dist/
+**/build/
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+*.tsbuildinfo
+
+# Runtime data and trained model artifacts
+webapp/server/uploads/
+webapp/server/models/
+
+# Operating system files
+.DS_Store
+Thumbs.db
